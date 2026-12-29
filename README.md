@@ -64,7 +64,7 @@ python3 comprobacion_mate.py
 
 ## Method and credits
 
-The search method is not new. It follows the random-encoder expurgation approach of Girard, the subset-exact GF(2) expurgation of Marchesi and the hybrid affine subset-exact expurgation of Li. The search program is an extended C++ engine that includes portions adapted from Marchesi's published code. The verifier `verify_mitm.c` is Marchesi's. What is new here is the explicit code found by our search.
+The search method is not new. It follows the random-encoder expurgation approach of Girard, the subset-exact GF(2) expurgation of Marchesi and the hybrid affine subset-exact expurgation of Li. The search program is an extended C++ engine that includes portions adapted from Marchesi's published code. The verifier `verify_mitm.c` is Marchesi's. What is new here is the explicit code found by our search. The search was carried out with the assistance of AI agents.
 
 - Girard, M. *Random encoders and expurgation improve 1,873 entries of the Grassl qubit code tables*, arXiv:2611.08744 (2026).
 - Marchesi, M. *Breaking 72 Records in Grassl's Quantum Code Tables on a Laptop via Subset-Exact Expurgation*, Zenodo (2026), https://doi.org/10.5281/zenodo.25215058; code: https://github.com/marcomarchesi/qecc

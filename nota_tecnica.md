@@ -25,7 +25,7 @@ The certificate file is `cand_n100_k68_d7.txt`, SHA-256 `6ec67678c19fbbb0ef873ef
 
 Found on December 29, 2026 by the parallel computational search (seed `20261229005`, 8 threads). The run log records that the solution came from the search, and that $0$ candidates were repaired. The solution timestamp in `eventos.log` is 10:54:40 UTC, i.e. 11:54 hora de Madrid.
 
-The search method is not new. It follows the random-encoder expurgation approach of Girard [4], the subset-exact GF(2) expurgation of Marchesi [5] and the hybrid affine subset-exact expurgation of Li [6]. The search program is an extended C++ engine that includes portions adapted from Marchesi's published code. The verifier `verify_mitm.c` is Marchesi's. What is new here is the explicit code found by our search.
+The search method is not new. It follows the random-encoder expurgation approach of Girard [4], the subset-exact GF(2) expurgation of Marchesi [5] and the hybrid affine subset-exact expurgation of Li [6]. The search program is an extended C++ engine that includes portions adapted from Marchesi's published code. The verifier `verify_mitm.c` is Marchesi's. What is new here is the explicit code found by our search. The search was carried out with the assistance of AI agents.
 
 ## 3. Verification
 
