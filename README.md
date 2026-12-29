@@ -5,7 +5,7 @@ Explicit construction and exhaustive exact verification of a **pure binary stabi
 - **Author:** Salvador Torres Gomis (ORCID [0009-0005-7941-3127](https://orcid.org/0009-0005-7941-3127); Independent Researcher, Spain)
 - **Date:** December 29, 2026
 - **Generator file SHA-256:** `6ec67678c19fbbb0ef873ef394682f5caad9eceb849ca77b760af7f1b38e0240`
-- **Zenodo DOI:** [10.5281/zenodo.25755271](https://doi.org/10.5281/zenodo.25755271) (all versions: 10.5281/zenodo.25755270)
+- **Zenodo DOI:** [10.5281/zenodo.25755270](https://doi.org/10.5281/zenodo.25755270) (all versions; resolves to the latest)
 - **Related:** `[[99, 67, 7]]_2`, DOI [10.5281/zenodo.25718951](https://doi.org/10.5281/zenodo.25718951)
 
 ## Status note
@@ -53,10 +53,10 @@ python3 comprobacion_mate.py
 
 - `cand_n100_k68_d7.txt` — 32 binary symplectic stabilizer generators in `X_bits|Z_bits` format (100 bits each).
 - `testigo_w7.txt` — weight-7 logical witness from the certification log.
-- `testigo_w7_mate.txt` — different weight-7 logical witness found by The second independent checker.
+- `testigo_w7_mate.txt` — different weight-7 logical witness found by the second independent checker.
 - `verify_standalone.py` — zero-dependency Python 3 verifier (commutation, rank, exhaustive MITM, witness).
 - `verify_minimal.py` — minimal independent verifier for commutation, rank, and witness.
-- `comprobacion_mate.py` — A second independent checker (NumPy).
+- `comprobacion_mate.py` — second independent checker (NumPy).
 - `verify_mitm.log`, `testigo_w7.log`, `validar_codigo.json`, `comprobacion_mate.log` — certification records.
 - `nota_tecnica.md` — technical note.
 - `SHA256SUMS` — checksums of the files in this folder.
@@ -68,4 +68,4 @@ Lengthening `[[99, 67, 7]]_2` gives `[[100, 67, 7]]_2`, because lengthening pres
 
 ## License
 
-CC-BY-4.0 (data and technical note) / MIT (verification scripts), matching the `[[99, 67, 7]]` package. Not released.
+CC-BY-4.0 (data and technical note) / MIT (verification scripts), matching the `[[99, 67, 7]]` package.

@@ -38,7 +38,7 @@ Found on December 29, 2026 by the parallel computational search (seed `202612290
 
 ## 4. Priority, short form
 
-See `../PRIORIDAD.md`. Lengthening `[[99, 67, 7]]_2` yields `[[100, 67, 7]]_2`, not `[[100, 68, 7]]_2`.
+Lengthening `[[99, 67, 7]]_2` yields `[[100, 67, 7]]_2`, not `[[100, 68, 7]]_2`. Pending check: whether the `[[102, 70, 7]]_2` code listed on codetables.de can be shortened twice to `[[100, 68, 7]]_2`.
 
 ## References
 
