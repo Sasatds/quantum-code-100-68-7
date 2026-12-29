@@ -42,7 +42,7 @@ PASS: Pure binary stabilizer code [[100, 68, 7]]_2 certified
   Witness (w=7): weight=7, in_normalizer=True, in_stabilizer=False => d=7 exact
 ```
 
-Mate's checker needs NumPy and expects the file name `certificado_n100_k68_d7.txt` in the working directory:
+The second independent checker needs NumPy and expects the file name `certificado_n100_k68_d7.txt` in the working directory:
 
 ```bash
 cp cand_n100_k68_d7.txt certificado_n100_k68_d7.txt
@@ -53,10 +53,10 @@ python3 comprobacion_mate.py
 
 - `cand_n100_k68_d7.txt` — 32 binary symplectic stabilizer generators in `X_bits|Z_bits` format (100 bits each).
 - `testigo_w7.txt` — weight-7 logical witness from the certification log.
-- `testigo_w7_mate.txt` — different weight-7 logical witness found by Mate's checker.
+- `testigo_w7_mate.txt` — different weight-7 logical witness found by The second independent checker.
 - `verify_standalone.py` — zero-dependency Python 3 verifier (commutation, rank, exhaustive MITM, witness).
 - `verify_minimal.py` — minimal independent verifier for commutation, rank, and witness.
-- `comprobacion_mate.py` — Mate's independent checker (NumPy).
+- `comprobacion_mate.py` — A second independent checker (NumPy).
 - `verify_mitm.log`, `testigo_w7.log`, `validar_codigo.json`, `comprobacion_mate.log` — certification records.
 - `nota_tecnica.md` — technical note.
 - `SHA256SUMS` — checksums of the files in this folder.

@@ -1,7 +1,5 @@
 # An Explicit Pure Binary Quantum Stabilizer Code `[[100, 68, 7]]_2`
 
-**CONFIDENTIAL local draft. Not published.**
-
 **Author:** Salvador Torres Gomis  
 **Affiliation:** Independent Researcher, Spain  
 **ORCID:** 0009-0005-7941-3127  
@@ -20,7 +18,7 @@ The certificate file is `cand_n100_k68_d7.txt`, SHA-256 `6ec67678c19fbbb0ef873ef
 3. The operator
    `XZZIIIIIIXIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIXIIIIIIIIII`
    has weight 7, lies in $N(S)$, and does not lie in $S$. Hence $d = 7$ exactly.
-   Mate's independent checker found another weight-7 logical:
+   A second independent checker found another weight-7 logical:
    `IIIIIIIIIIIIIIIXIIIIIIIIIIIIIIIIIIIIIZIXIIIIIIIIIIIIIIIXIIIIIIYIIIIIIIIIIYIIIIIXIIIIIIIIIIIIIIIIIIII`.
 
 ## 2. Construction
