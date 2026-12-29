@@ -1,0 +1,4 @@
+conmutan True
+rango 32
+sindromes 4410751 distintos 4410751 => sin operador de peso 1..6
+testigo peso 7 fuera del estabilizador [(15, 0), (37, 1), (39, 0), (55, 0), (62, 2), (73, 2), (79, 0)]
