@@ -7,8 +7,8 @@ Proves from first principles:
   1. Pairwise symplectic commutation of all r = 32 generators over F_2.
   2. Exact F_2 rank r = 32 => k = n - r = 68 logical qubits.
   3. Exact Meet-in-the-Middle (MITM) distance >= 7 and purity:
-     Enumerates all 4,278,880 Pauli operators of weight <= 3 and verifies that
-     all 4,278,880 syndromes are pairwise distinct (0 collisions). Since every
+     Enumerates all 4,410,751 Pauli operators of weight <= 3 and verifies that
+     all 4,410,751 syndromes are pairwise distinct (0 collisions). Since every
      Pauli of weight <= 6 factors as P = A * B with wt(A), wt(B) <= 3, zero
      collisions implies no non-identity Pauli of weight <= 6 commutes with all
      stabilizer generators => pure code with d >= 7.

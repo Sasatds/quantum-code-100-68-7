@@ -10,7 +10,7 @@ Explicit construction and exhaustive exact verification of a **pure binary stabi
 
 ## Status note
 
-Pending check: whether the `[[102, 70, 7]]_2` code listed on codetables.de can be shortened twice to `[[100, 68, 7]]_2` (distance-preserving shortening is not an unconditional propagation rule). This note will be updated with the outcome.
+The comparison with the `[[102, 70, 7]]_2` code listed on codetables.de (whether it can be shortened twice to `[[100, 68, 7]]_2`) is reported in the description of the Zenodo record, which is kept up to date.
 
 ## Summary of Result
 
@@ -61,6 +61,14 @@ python3 comprobacion_mate.py
 - `nota_tecnica.md` — technical note.
 - `SHA256SUMS` — checksums of the files in this folder.
 - `LICENSE` — MIT, copied from the `[[99, 67, 7]]` repository.
+
+## Method and credits
+
+The search method is not new. It follows the random-encoder expurgation approach of Girard, the subset-exact GF(2) expurgation of Marchesi and the hybrid affine subset-exact expurgation of Li. The search program is an extended C++ engine that includes portions adapted from Marchesi's published code. The verifier `verify_mitm.c` is Marchesi's. What is new here is the explicit code found by our search.
+
+- Girard, M. *Random encoders and expurgation improve 1,873 entries of the Grassl qubit code tables*, arXiv:2611.08744 (2026).
+- Marchesi, M. *Breaking 72 Records in Grassl's Quantum Code Tables on a Laptop via Subset-Exact Expurgation*, Zenodo (2026), https://doi.org/10.5281/zenodo.25215058; code: https://github.com/marcomarchesi/qecc
+- Li, Z. *201 New Pure Binary Quantum Stabilizer Code Distance Records (d = 8..12) via Hybrid Affine Subset-Exact Expurgation*, v2.0.0 (2026), https://github.com/kingsgold/quantum-codes-distance-records
 
 ## Relation to `[[99, 67, 7]]_2`
 
