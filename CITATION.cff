@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or its verifier, please cite it as below."
+title: "Explicit Pure Binary Quantum Stabilizer Code [[100, 68, 7]]_2 with Exhaustive Meet-in-the-Middle Certificate"
+type: dataset
+authors:
+  - family-names: "Torres Gomis"
+    given-names: "Salvador"
+    orcid: "https://orcid.org/0009-0005-7941-3127"
+    affiliation: "Independent Researcher, Alicante, Spain"
+date-released: 2026-12-29
+doi: "10.5281/zenodo.25755575"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25755575"
+    description: "Zenodo record (version 2)"
+  - type: doi
+    value: "10.5281/zenodo.25755270"
+    description: "Zenodo concept DOI (all versions)"
+repository-code: "https://github.com/Sasatds/quantum-code-100-68-7"
+url: "https://doi.org/10.5281/zenodo.25755575"
+license: MIT
+keywords:
+  - quantum error correction
+  - stabilizer codes
+  - binary quantum codes
+  - "[[100, 68, 7]]"
+abstract: >-
+  Explicit generator matrix and exhaustive certificate for a pure binary
+  stabilizer quantum error-correcting code [[100, 68, 7]]_2. The search was
+  carried out with the assistance of AI agents. The repository code is under
+  the MIT license; the data and technical note are under CC BY 4.0.
